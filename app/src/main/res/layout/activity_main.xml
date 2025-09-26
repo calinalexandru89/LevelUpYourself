@@ -127,12 +127,26 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/headLabel"
         app:layout_constraintVertical_bias="0.0" />
+    <!-- OVERLAY-ul de umplere pentru corp -->
+    <ImageView
+        android:id="@+id/bodyFillView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:src="@android:color/transparent"
+        android:scaleType="fitCenter"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintTop_toTopOf="@id/bodyView"
+        app:layout_constraintBottom_toBottomOf="@id/bodyView"
+        app:layout_constraintStart_toStartOf="@id/bodyView"
+        app:layout_constraintEnd_toEndOf="@id/bodyView"/>
+
 
     <ImageView
         android:id="@+id/bookView"
         android:layout_width="100dp"
         android:layout_height="100dp"
-        android:src="@drawable/book"
+        android:src="@drawable/book_progress_layer"
         android:contentDescription="Book"
         android:layout_margin="16dp"
         app:layout_constraintBottom_toBottomOf="parent"

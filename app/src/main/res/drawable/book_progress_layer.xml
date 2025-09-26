@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- baza: cartea normală -->
+    <item
+        android:id="@+id/layer_base">
+        <bitmap
+            android:src="@drawable/book" />
+    </item>
+
+    <!-- progres: aceeași carte, colorată verde, „tăiată” vertical de jos în sus -->
+    <item
+        android:id="@+id/layer_progress">
+        <clip
+            android:clipOrientation="vertical"
+            android:gravity="bottom">
+            <bitmap
+                android:src="@drawable/book"
+                android:tint="#4CAF50"
+                android:tintMode="src_in" />
+        </clip>
+    </item>
+
+</layer-list>
